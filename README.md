@@ -13,7 +13,7 @@
 
 **📖 Programming languages**
 - My favourites are:
-- - C, C++
+  - C, C++
   - C#
   - Lisp/Scheme
   - Lua
